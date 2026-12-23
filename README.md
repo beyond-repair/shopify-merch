@@ -26,3 +26,9 @@ Everything here comes from /workspace/streams/shopify-merch: PRODUCTS.md, set A 
 - Contact email for everything: atomic.dream.labs@gmail.com.
 - Nothing goes live or is sent until Scrutinizer passes it. Reviews: beyond-repair/adl-operations, governance/REVIEWS.md.
 - Verified revenue across all products: $0.
+
+## Operating state checked Dec 23, 2026, about 2:03 AM ET (read-only)
+- This repository is public on GitHub. The line under the title saying "Private product repository" and the rule "Private repository. Keep it private" are out of date.
+- There is no public store link. The storefront https://0kajuc-es.myshopify.com/ redirects to its password page, so the store is not open to buyers.
+- The merged draft of 26 products passed Scrutinizer at 1:08 AM ET; import and publishing are not approved.
+- How it makes money: sales of print-on-demand merchandise. It cannot earn today: nothing is imported, no print provider is connected, and the store is password-protected. The trial ends around Dec 24.
